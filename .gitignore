@@ -1,0 +1,18 @@
+# Virtual environments
+venv/
+.venv/
+
+# Dataset and generated model files
+Data/
+Models/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Sensitive configuration
+.env
+.streamlit/secrets.toml
